@@ -59,10 +59,10 @@
 
 <div>
 
-**Zentrale fuer Hardware-Monitoring, tiefgehende Systemdiagnose und Echtzeit-Telemetrie unter Windows.**
+**Zentrale für Hardware-Monitoring, tiefgehende Systemdiagnose und Echtzeit-Telemetrie unter Windows.**
 
 - Tiefgehende CPU-, RAM- und GPU-Analyse: Spezifikationen, Taktraten, Temperaturen, Timings und Hardware-Befehlssaetze.
-- Echtzeit-Telemetriediagramme in einer modernen WPF- und XAML-Oberflaeche.
+- Echtzeit-Telemetriediagramme in einer modernen WPF- und XAML-Oberfläche.
 - Laufwerksueberwachung: SMART-Werte, Temperaturen, SSD-Verschleiss und Geschwindigkeitsdaten.
 - Export vollstaendiger System-, Treiber- und Hardwareberichte im TXT- und HTML-Format.
 
